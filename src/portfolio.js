@@ -133,11 +133,11 @@ const bigProjects = {
 };
 
 const achievementSection = {
-  title: emoji("Achievements & Certifications 🏆"),
-  subtitle: "Courses and certifications.",
+  title: "Courses",
+  subtitle: "Courses I have completed.",
   achievementsCards: [
     {
-      title: "NVIDIA Deep Learning Course",
+      title: "Introduction to Deep Learning",
       subtitle: "NVIDIA Deep Learning Institute",
       image: require("./assets/images/nvidiaLogo.png"),
       imageAlt: "NVIDIA",
@@ -146,7 +146,7 @@ const achievementSection = {
       ]
     },
     {
-      title: "DEPI Microsoft Power BI Specialist",
+      title: "DEPI Data Analysis Track",
       subtitle: "Digital Egypt Pioneers Initiative",
       image: require("./assets/images/depiLogo.png"),
       imageAlt: "DEPI",

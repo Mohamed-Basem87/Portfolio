@@ -1,13 +1,13 @@
 # Mohamed Basem Portfolio
 
-A modern and responsive personal portfolio website built to showcase my projects, skills, certifications, and experience in Data Analysis, Business Intelligence, and Artificial Intelligence.
+A modern and responsive personal portfolio website built to showcase my projects, skills, education and courses in Data Analysis, Business Intelligence, and Artificial Intelligence.
 
 ## Features
 
 * Responsive design for desktop, tablet, and mobile devices
 * Interactive project showcase
 * Skills and technologies section
-* Education and certifications
+* Education and courses
 * Contact information and social links
 * Fast and modern React-based interface
 
@@ -43,7 +43,7 @@ Built an interactive Power BI dashboard on a synthetic volunteer dataset to anal
 
 ### Personal Portfolio Website
 
-Designed and developed a modern portfolio website to showcase projects, technical skills, certifications, and professional experience.
+Designed and developed a modern portfolio website to showcase projects, technical skills, education and courses.
 
 ## Getting Started
 
@@ -108,7 +108,7 @@ You can update:
 * Skills
 * Education
 * Projects
-* Certifications
+* Courses
 * Contact information
 * Social media links
 
@@ -130,7 +130,7 @@ The portfolio can be deployed using:
 
 ### Mohamed Basem
 
-Data Analyst | AI Student
+Junior Data Analyst and AI Engineer
 
 * GitHub: https://github.com/Mohamed-Basem87
 * LinkedIn: https://www.linkedin.com/in/mohamed-basem1/
