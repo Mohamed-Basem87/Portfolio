@@ -364,8 +364,8 @@
         <div class="card-text">
           <p>This project aimed to build an interactive Power BI dashboard to analyze Fitbit activity and health data, helping track key fitness indicators such as calories burned, steps taken, distance traveled, floors climbed, and activity intensity levels.</p>
           <p>During the data preparation phase in Power Query, multiple files were combined, data types were corrected for date and numeric fields, duplicates were removed, and columns were renamed and standardized to create a clean, analysis-ready dataset.</p>
-          <p>The data model was built around a central daily activity table containing Date, Calories, Steps, Distance, Floors, Sitting Minutes, and activity intensity minutes. A supporting Key Measures table stores target benchmark values for Calories, Steps, and Floors — enabling direct comparisons between actual performance and predefined goals using Gauge Charts.</p>
-          <p>DAX measures were created for Average Calories, Steps, Distance, Floors, and all three activity intensity levels (Slow, Moderate, Intense). The dashboard includes dynamic slicers for year, month (button-style), and a day-range slider for flexible day-level exploration.</p>
+          <p>The data model was built around a central daily activity table containing Date, Calories, Steps, Distance, Floors, Sitting Minutes, and activity intensity minutes. A Key_Measure measure table holds the gauge bounds and target benchmarks for calories, steps and floors, so the gauges compare actual averages with those targets.</p>
+          <p>The visuals use implicit averages for calories, steps, distance, floors and the three activity intensity levels. Explicit DAX measures hold the gauge bounds and targets, plus a total activity minutes sum. The dashboard includes dynamic slicers for year, month (button-style) and a day-range slider for flexible day-level exploration.</p>
         </div>
       </div>
 
@@ -403,7 +403,7 @@
             <div class="result-icon">🔥</div>
             <div class="result-text">
               <h4>Slow activity dominated at 79.24% of activity minutes</h4>
-              <p>Slow activity accounts for 79.24% of minutes; intense activity is 8.85% overall and 9.04% in January 2016.</p>
+              <p>Slow activity accounts for 79.24% of minutes, moderate 8.85% and intense 11.91%; in January 2016 the intense share is 8.99%.</p>
             </div>
           </div>
           <div class="result-item">
