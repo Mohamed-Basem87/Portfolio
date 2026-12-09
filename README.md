@@ -35,7 +35,7 @@ Designed a dashboard to analyze user activity, exercise patterns, calories burne
 
 ### COVID-19 Business Impact Analysis
 
-Built a six-page Power BI analysis of COVID-19's impact on 20 U.S. companies (2018–2022), comparing stock returns, volatility, beta, drawdown, Tech vs Non-Tech performance, and investor scenarios.
+Built a seven-page Power BI analysis of COVID-19's impact on 20 U.S. companies (2018–2022), comparing stock returns, volatility, beta, drawdown, Tech vs Non-Tech performance, and investor scenarios.
 
 ### Volunteer Management & Performance Dashboard
 
